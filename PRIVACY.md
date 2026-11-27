@@ -31,4 +31,4 @@ If this policy changes, the new version is published here with a new date.
 
 ## Contact
 
-Questions about privacy: [open an issue](https://github.com/Sephraih/sWinremore-Companion/issues).
+Questions about privacy: [open an issue](https://github.com/Sephraih/sWinremote-Companion/issues).

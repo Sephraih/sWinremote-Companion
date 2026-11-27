@@ -4,7 +4,7 @@ The free Windows app that lets **sWinRemote** on your iPhone control your PC: a 
 
 The iPhone app sends input; this small companion app runs in the taskbar tray on your PC and performs the mouse moves, clicks and key presses.
 
-**[⬇ Download sWinRemote-Companion.exe](https://github.com/Sephraih/sWinremore-Companion/releases/latest/download/sWinRemote-Companion.exe)** (Windows 10 or 11, 64-bit, about 50 MB, no installation needed)
+**[⬇ Download sWinRemote-Companion.exe](https://github.com/Sephraih/sWinremote-Companion/releases/latest/download/sWinRemote-Companion.exe)** (Windows 10 or 11, 64-bit, about 50 MB, no installation needed)
 
 ---
 
@@ -35,7 +35,7 @@ The companion lives in the taskbar tray (bottom right, possibly under the **^** 
 ## FAQ
 
 ### "Windows protected your PC"?
-Windows shows this for programs that haven't been downloaded by many people yet or aren't signed with a paid certificate. Click **More info → Run anyway**. The download's SHA-256 checksum is listed on each [release](https://github.com/Sephraih/sWinremore-Companion/releases), if you want to check the file is the original.
+Windows shows this for programs that haven't been downloaded by many people yet or aren't signed with a paid certificate. Click **More info → Run anyway**. The download's SHA-256 checksum is listed on each [release](https://github.com/Sephraih/sWinremote-Companion/releases), if you want to check the file is the original.
 
 ### The iPhone doesn't find my PC
 - Make sure the companion is running (tray icon).
@@ -68,6 +68,6 @@ TCP port **47821**, plus Bonjour (mDNS) so the iPhone can find the PC.
 
 ## Support
 
-Questions or problems: [open an issue](https://github.com/Sephraih/sWinremore-Companion/issues).
+Questions or problems: [open an issue](https://github.com/Sephraih/sWinremote-Companion/issues).
 
 [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md)

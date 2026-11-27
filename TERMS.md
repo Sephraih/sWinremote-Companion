@@ -8,4 +8,4 @@
 4. **No warranty.** The software is provided "as is", without warranty of any kind. To the extent permitted by law, we are not liable for any damage or data loss resulting from its use.
 5. **Changes.** These terms may be updated; the current version is always published here.
 
-Questions: [open an issue](https://github.com/Sephraih/sWinremore-Companion/issues).
+Questions: [open an issue](https://github.com/Sephraih/sWinremote-Companion/issues).
